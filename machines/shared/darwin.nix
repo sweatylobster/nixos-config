@@ -150,6 +150,8 @@
       "whatsapp"
     ];
     brews = [
+      "ocrmypdf"
+      "geckodriver"
       # "m-cli" # exposes options for use in `system.defaults.CustomUserPreferences` downstairs
     ];
   };
