@@ -152,6 +152,7 @@
     brews = [
       "ocrmypdf"
       "geckodriver"
+      "xidel"
       # "m-cli" # exposes options for use in `system.defaults.CustomUserPreferences` downstairs
     ];
   };
