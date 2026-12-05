@@ -30,13 +30,18 @@
       htmlq
       hyperfine
       imagemagick
+      isync
       jq
       just
       moreutils
       mpv
+      msmtp
       mupdf
+      mullvad
+      mutt-wizard
       # ncdu
       # netcat-gnu
+      neomutt
       nmap
       # ocrmypdf
       odin
